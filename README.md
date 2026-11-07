@@ -3,77 +3,6 @@ html     <p align="center">       <img src="YOUR_IMAGE_URL"            alt="Navj
 
 # 👋 Hello World! I'm Navjyot
 
-### 🚀 Aspiring iOS App Developer | Swift Learner | Future Apple Ecosystem Developer
-
-Welcome to my GitHub profile!
-
-I'm on a mission to become a professional **iOS App Developer**, learning Swift from the fundamentals and working toward building beautiful, useful, and user-friendly applications for Apple platforms.
-
-I believe in learning by doing, writing clean code, solving problems, and improving every single day.
-
-> 💡 Every expert developer was once a beginner. My journey starts with one line of Swift at a time.
-
----
-
-## 👨‍💻 About Me
-
-- 🍎 Focused on becoming an iOS App Developer.
-- 🧑‍💻 Currently learning **Swift programming** and its core concepts.
-- 🛠️ Practicing with **Xcode** and exploring **SwiftUI**.
-- 📚 Learning through hands-on coding, experiments, and small projects.
-- 🎯 Goal: Build and publish my own iOS applications.
-- 🌱 Always curious, always learning, always improving.
-
----
-
-## 🛠️ My Learning Roadmap
-
-- [x] Start my iOS development journey
-- [x] Create my GitHub developer profile
-- [ ] Master Swift fundamentals and data types
-- [ ] Understand optionals, nil-coalescing, and error handling
-- [ ] Learn functions, closures, structures, and classes
-- [ ] Build user interfaces with SwiftUI
-- [ ] Learn state management and navigation
-- [ ] Work with APIs, JSON, and asynchronous programming
-- [ ] Understand Git, GitHub, and version control
-- [ ] Build and document real-world iOS projects
-- [ ] Learn testing, debugging, and app architecture
-- [ ] Prepare an iOS developer portfolio
-- [ ] Publish my first iOS app on the App Store
-
----
-
-## 💻 Technologies I'm Learning
-
-| Technology | Purpose |
-|---|---|
-| Swift | Core programming language |
-| Xcode | Apple app development environment |
-| SwiftUI | Building modern app interfaces |
-| Git & GitHub | Version control and collaboration |
-| UIKit | Understanding traditional iOS interfaces |
-| REST APIs & JSON | Connecting apps to online services |
-| Core Data / SwiftData | Learning local data persistence |
-
-*My skills and roadmap will grow as I gain practical experience.*
-
----
-
-## 🚀 Projects
-
-I'm building my skills one project at a time.
-
-Here are the projects I plan to develop and share:
-
-- 📱 **Swift Fundamentals** — Small programs demonstrating Swift concepts.
-- 🧮 **Calculator App** — Practice logic, layouts, and user interaction.
-- ✅ **Task Manager** — Explore lists, state management, and data storage.
-- 🌦️ **Weather App** — Learn APIs, JSON, and asynchronous programming.
-- 💰 **Expense Tracker** — Practice forms, data models, and persistence.
-
-More projects will be added as I build and complete them.
-
 ---
 
 ## 📈 My Developer Philosophy
@@ -88,22 +17,66 @@ struct Developer {
 let myJourney = Developer()
 print(myJourney.goal)
 ```
+# IOS-App-with-Swift-programming-
+Your complete iOS app developer roadmap
+
+<div align="center">
+
+Navjyot — iOS App Developer Roadmap
+
+From Swift Beginner to Job-Ready iOS Developer
+<p>
+  <img src="https://img.shields.io/badge/Swift-Learning-orange?logo=swift&logoColor=white" alt="Swift learning badge" />
+  <img src="https://img.shields.io/badge/SwiftUI-Learning-blue?logo=swift&logoColor=white" alt="SwiftUI learning badge" />
+  <img src="https://img.shields.io/badge/Xcode-Development-blue?logo=xcode&logoColor=white" alt="Xcode development badge" />
+  <img src="https://img.shields.io/badge/GitHub-Portfolio-black?logo=github&logoColor=white" alt="GitHub portfolio badge" />
+</p>
+
+My mission: Learn Swift, build useful iOS apps, and create a portfolio that demonstrates my skills.
+</div>
+
+👨‍💻 About This Roadmap
+Welcome to my iOS development learning journey! This repository documents my progress from Swift fundamentals to building, testing, and preparing real iOS applications.
+I will focus on understanding why code works, where it is used in real apps, and how to apply each concept through practical projects.
+# Hi, I'm Navjot 👋
+
+### Aspiring iOS Developer | Swift | SwiftUI | Apple Ecosystem
+
+I'm passionate about building beautiful, intuitive, and user-friendly applications for the Apple ecosystem.
+
+Currently focused on mastering **Swift, SwiftUI, and iOS Development** through hands-on projects, continuous learning, and practical problem-solving.
+
+### 🚀 Currently Learning
+- Swift Programming
+- SwiftUI & UI Development
+- iOS App Architecture
+- Xcode & Apple Development Tools
+
+### 🛠️ Technologies
+- Swift
+- SwiftUI
+- Xcode
+- Git & GitHub
+
+### 🎯 My Goal
+To become a professional iOS Developer and build meaningful, high-quality applications for Apple platforms.
+
+---
+
+*Learning by building. Growing with every line of code.* 💻
+🎯 My Commitment
+I will learn one concept at a time, write code myself, run it in Xcode, understand why it works, and apply it to real projects. I will document my progress on GitHub and improve my apps through practice and feedback.
+One concept. One coding session. One step closer to becoming an iOS developer.
+<div align="center">
+
+Built with Swift, curiosity, consistency, and a commitment to learning.
+</div>
+
 
 **My formula for growth:**
 
 Learn → Practice → Build → Debug → Improve → Repeat 🔁
 
----
-
-## 🤝 Let's Connect
-
-I'm excited to learn from the developer community, share my progress, and collaborate on interesting projects.
-
-If you're an iOS developer, Swift enthusiast, or fellow learner, let's connect and grow together!
-
-⭐ Feel free to explore my repositories and follow my journey.
-
----
 
 ### ✨ One Day at a Time. One App at a Time.
 
