@@ -18,13 +18,13 @@ let myJourney = Developer()
 print(myJourney.goal)
 ```
 # IOS-App-with-Swift-programming-
-Your complete iOS app developer roadmap
+
 
 <div align="center">
 
 Navjyot — iOS App Developer Roadmap
 
-From Swift Beginner to Job-Ready iOS Developer
+From Swift Beginner to -Ready iOS Developer
 <p>
   <img src="https://img.shields.io/badge/Swift-Learning-orange?logo=swift&logoColor=white" alt="Swift learning badge" />
   <img src="https://img.shields.io/badge/SwiftUI-Learning-blue?logo=swift&logoColor=white" alt="SwiftUI learning badge" />
@@ -63,23 +63,3 @@ To become a professional iOS Developer and build meaningful, high-quality applic
 
 ---
 
-*Learning by building. Growing with every line of code.* 💻
-🎯 My Commitment
-I will learn one concept at a time, write code myself, run it in Xcode, understand why it works, and apply it to real projects. I will document my progress on GitHub and improve my apps through practice and feedback.
-One concept. One coding session. One step closer to becoming an iOS developer.
-<div align="center">
-
-Built with Swift, curiosity, consistency, and a commitment to learning.
-</div>
-
-
-**My formula for growth:**
-
-Learn → Practice → Build → Debug → Improve → Repeat 🔁
-
-
-### ✨ One Day at a Time. One App at a Time.
-
-**Thanks for visiting my profile!**
-
-*Building my future in iOS development, one line of Swift at a time.* 🍎
