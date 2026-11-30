@@ -1,9 +1,8 @@
-html     <p align="center">       <img src="YOUR_IMAGE_URL"            alt="Navjyot iOS Developer Banner"            width="100%">     </p>
 
 
 # 👋 Hello World! I'm Navjyot
 
----
+<img width="512" height="990" alt="Welcome" src="https://github.com/user-attachments/assets/a5e015ff-49aa-4fcf-acbf-05d118c93f28" />
 
 ## 📈 My Developer Philosophy
 
